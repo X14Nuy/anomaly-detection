@@ -1,0 +1,110 @@
+[
+  {
+    "dataset": "N-BaIoT",
+    "model": "River-HalfSpaceTrees",
+    "roc_auc": 0.96665524,
+    "average_precision": 0.9452286752632612,
+    "f1_at_p95_benign": 0.9819324430479183,
+    "threshold_p95_benign": 0.7943611741682975,
+    "mean_score_benign": 0.5645009621917808,
+    "mean_score_attack": 0.8036080001252447,
+    "fit_seconds": 0.5432382000144571,
+    "score_seconds": 1.5860317000187933
+  },
+  {
+    "dataset": "N-BaIoT",
+    "model": "PySAD-xStream",
+    "roc_auc": 0.99999888,
+    "average_precision": 0.9999988422907158,
+    "f1_at_p95_benign": 0.9827044025157232,
+    "threshold_p95_benign": -2.8704136442745716,
+    "mean_score_benign": -4.063417842168319,
+    "mean_score_attack": -1.0038247991428737,
+    "fit_seconds": 35.352553299977444,
+    "score_seconds": 94.1448895999929
+  },
+  {
+    "dataset": "N-BaIoT",
+    "model": "RRCF",
+    "roc_auc": 0.99999992,
+    "average_precision": 0.9999999200079984,
+    "f1_at_p95_benign": 0.9859016070196195,
+    "threshold_p95_benign": 25.346838075880765,
+    "mean_score_benign": 6.301106517005822,
+    "mean_score_attack": 127.547944,
+    "fit_seconds": 0.3263272999320179,
+    "score_seconds": 71.53511600010097
+  },
+  {
+    "dataset": "IoT-23",
+    "model": "River-HalfSpaceTrees",
+    "roc_auc": 0.8573128172588833,
+    "average_precision": 0.6469483390167402,
+    "f1_at_p95_benign": 0.29739776951672864,
+    "threshold_p95_benign": 0.7971613307240705,
+    "mean_score_benign": 0.36816797242393234,
+    "mean_score_attack": 0.7104976219178083,
+    "fit_seconds": 0.1517755000386387,
+    "score_seconds": 0.20903859997633845
+  },
+  {
+    "dataset": "IoT-23",
+    "model": "PySAD-xStream",
+    "roc_auc": 0.8613166243654823,
+    "average_precision": 0.6553749252695203,
+    "f1_at_p95_benign": 0.45977011494252873,
+    "threshold_p95_benign": -1.4285714285714286,
+    "mean_score_benign": -3.6944405974075907,
+    "mean_score_attack": -1.8015340802502333,
+    "fit_seconds": 2.92365529993549,
+    "score_seconds": 5.864350100047886
+  },
+  {
+    "dataset": "IoT-23",
+    "model": "RRCF",
+    "roc_auc": 0.8624365482233503,
+    "average_precision": 0.687230212045208,
+    "f1_at_p95_benign": 0.3880070546737213,
+    "threshold_p95_benign": 23.41452922850442,
+    "mean_score_benign": 7.842397399913787,
+    "mean_score_attack": 21.726778043903824,
+    "fit_seconds": 0.24322539998684078,
+    "score_seconds": 8.574959099991247
+  },
+  {
+    "dataset": "CICIoT2023",
+    "model": "River-HalfSpaceTrees",
+    "roc_auc": 0.9454083,
+    "average_precision": 0.9144514642784247,
+    "f1_at_p95_benign": 0.5009302991269501,
+    "threshold_p95_benign": 0.842234614481409,
+    "mean_score_benign": 0.7098517028571428,
+    "mean_score_attack": 0.8434316562035227,
+    "fit_seconds": 0.45887940004467964,
+    "score_seconds": 1.4594562000129372
+  },
+  {
+    "dataset": "CICIoT2023",
+    "model": "PySAD-xStream",
+    "roc_auc": 0.9965748,
+    "average_precision": 0.9921084561515126,
+    "f1_at_p95_benign": 0.9569377990430622,
+    "threshold_p95_benign": -1.461997857184066,
+    "mean_score_benign": -2.7042895542819116,
+    "mean_score_attack": -1.1911559097858007,
+    "fit_seconds": 16.61970750009641,
+    "score_seconds": 44.31322979996912
+  },
+  {
+    "dataset": "CICIoT2023",
+    "model": "RRCF",
+    "roc_auc": 0.99998736,
+    "average_precision": 0.9999875511976273,
+    "f1_at_p95_benign": 0.9677731539727088,
+    "threshold_p95_benign": 27.528739961427462,
+    "mean_score_benign": 10.064782778427219,
+    "mean_score_attack": 119.47616158979048,
+    "fit_seconds": 0.3200317999580875,
+    "score_seconds": 70.10431139997672
+  }
+]
